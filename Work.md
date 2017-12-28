@@ -19,9 +19,11 @@ Pentru fiecare task pe care il facem, ne vom face cate un branch cu nume repreze
 
     * git push origin 'your branch' --force
 
+
     Dupa acesti pasi, fiecare poate face pull request direct de pe gitHub.
 
-    Am facut branch-ul de develop de la care pornim si in care o sa le adaugam si pe celelalte pe rand.
+    Am facut branch-ul de develop de la care pornim si in care o sa le adaugam si pe 
+celelalte pe rand.
 
 
 
